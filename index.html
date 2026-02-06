@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <title>Document</title>
+<!-- Basic SEO -->
+<meta name="title" content="Job Eligibility Portal">
+<meta name="description" content="Interactive web app to analyze user skills, evaluate job readiness, calculate skill match percentage, and suggest missing skills.">
+<meta name="keywords" content="Job Eligibility Portal, Skill Analyzer, Job Readiness, Frontend Project, JavaScript Project, Career Tool">
+<meta name="author" content="Bharathkumar P">
+
+<!-- Responsive -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Social Media Preview -->
+<meta property="og:title" content="Job Eligibility Portal">
+<meta property="og:description" content="Analyze skills and check job readiness with interactive UI and role-based validation.">
+<meta property="og:type" content="website">
+
+<!-- Browser Theme Color -->
+<meta name="theme-color" content="#e50914">
+</head>
+<body>
+    
+
+
+
+<div class="container">
+    <div class="row">
+
+
+
+<div class="col">
+
+
+<div class="card">
+
+<h2>Job Eligibility Portal</h2>
+
+<h5><strong>Select Target Role</strong></h5>
+
+<select name="" id="role">
+    <option value="">-------Choose Job Role-------</option>
+    <option value="frontend">FrontEnd Developer</option>
+    <option value="backend">BackEnd Developer</option>
+    <option value="digital">Digital Marketer</option>
+    <option value="analyst">Data Analyst</option>
+</select>
+
+<label for="">Your Skills</label>
+<div>
+    <label><input type="checkbox" value="html">Html</label>
+    <label><input type="checkbox" value="css">CSS</label>
+    <label><input type="checkbox" value="javascript">Java Script</label>
+    <label><input type="checkbox" value="reactjs">React Js</label>
+    <label><input type="checkbox" value="node js">Node Js</label>
+    <label><input type="checkbox" value="seo">SEO</label>
+    <label><input type="checkbox" value="python">Python</label>
+    <label><input type="checkbox" value="sql">SQL</label>
+</div>
+
+<button onclick="AnalyzeSkills()" type="button">Analyze Skills</button>
+
+<div class="result" id="result"></div>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
